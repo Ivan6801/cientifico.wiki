@@ -6,5 +6,6 @@ Creamos configuracion inicial ejecutando
 * git init 
 * npm init -y
 * code .
-Creamos nuestras carpetas de la siguiente forma
-![](https://static.platzi.com/media/user_upload/Untitled-8b9510ec-cdb5-4e40-9a2b-705a6b9a694e.jpg)
+
+ Creamos nuestras carpetas de la siguiente forma
+* ![](https://static.platzi.com/media/user_upload/Untitled-8b9510ec-cdb5-4e40-9a2b-705a6b9a694e.jpg)
