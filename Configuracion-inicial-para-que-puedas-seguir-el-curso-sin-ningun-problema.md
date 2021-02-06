@@ -16,9 +16,14 @@ En nuestro index.html creamos la estructura básica.
 * Dentro del <body> creamos un <main> con clase Main
 * Dentro del <main> un <header> con clase Header y un id header
 * Dentro del <main> una <section> con un id content
-* Dentro de la <section> un <div> con un id loading
+* Dentro de la <section> un con un id loading
 
+Nos quedaria algo asi:
 
 ***
-Nos quedaria algo asi:
+
+Luego de esto instalamos las dependencias que necesitamos
+* npm install @babel/core babel-loader html-webpack-plugin webpack webpack-cli@3.3.11 webpack-dev-server --save-dev 
+
+
 
